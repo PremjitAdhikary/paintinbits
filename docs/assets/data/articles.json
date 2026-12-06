@@ -211,7 +211,7 @@
     "date": "2025-10-11",
     "preview": "aac_banner",
     "published": true, 
-    "publication": "This got published on Xomonnoy, but yet to be released."
+    "publication": "This got published on Xomonnoy 2025, but released on 2026."
   },
   {
     "id": 1025,
@@ -221,7 +221,7 @@
     "date": "2025-10-24",
     "preview": "ftm_banner",
     "published": true, 
-    "publication": "This got published on Xomonnoy, but yet to be released.",
+    "publication": "This got published on Xomonnoy 2025, but released on 2026.",
     "tag": "elf"
   },
   {
@@ -232,5 +232,15 @@
     "date": "2025-12-24",
     "preview": "st_banner",
     "tag": "h-v"
+  },
+  {
+    "id": 1027,
+    "name": "TDD Strip",
+    "path": "articles/tdd-strip",
+    "description": "Just a fun strip for NewsCorpAustralias internal group",
+    "date": "2026-12-06",
+    "preview": "tdds_banner",
+    "published": false, 
+    "publication": "This got published on NewsCorp NewsLetter."
   }
 ]

@@ -9,8 +9,8 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class RaiseTheDeadComponent implements OnInit {
 
-  public finalImg: IImage;
-  public slideImages: IImage[];
+  public finalImg!: IImage;
+  public slideImages!: IImage[];
 
   constructor(private _raiseService: RaiseTheDeadService) { }
 

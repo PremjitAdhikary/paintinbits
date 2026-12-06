@@ -9,8 +9,8 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class AwesomeAssamConventionComponent implements OnInit {
 
-  public comics: IImage[];
-  public published: IImage[];
+  public comics!: IImage[];
+  public published!: IImage[];
 
   constructor(private _awesomeAssamConventionService : AwesomeAssamConventionService) { }
 

@@ -8,9 +8,9 @@ import { TheKnotService } from '../services/the-knot.service';
   styleUrls: ['./the-knot.component.css']
 })
 export class TheKnotComponent implements OnInit, AfterViewInit {
-  @ViewChild('comicsHolder') comicsHolder: ElementRef;
-  public comics: IImage[];
-  public published: IImage;
+  @ViewChild('comicsHolder') comicsHolder!: ElementRef;
+  public comics!: IImage[];
+  public published!: IImage;
 
   constructor(private _theKnotService: TheKnotService) { }
 

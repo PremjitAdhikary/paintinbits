@@ -9,9 +9,9 @@ import { InnerBrahmaService } from '../services/inner-brahma.service';
 })
 export class InnerBrahmaComponent implements OnInit {
   
-  public comics: IImage[];
+  public comics!: IImage[];
 
-  public published: IImage;
+  public published!: IImage;
 
   constructor(private _innerBrahmaService: InnerBrahmaService) { }
 

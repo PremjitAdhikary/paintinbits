@@ -9,7 +9,7 @@ import { MoodsService } from '../services/moods.service';
 })
 export class MoodsComponent implements OnInit {
 
-  public slideImages: IImage[];
+  public slideImages!: IImage[];
 
   constructor(private _moodsService: MoodsService) { }
 

@@ -9,8 +9,8 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class ProjectEtchComponent implements OnInit {
 
-  public etchAllImg: IImage;
-  public slideImages: IImage[];
+  public etchAllImg!: IImage;
+  public slideImages!: IImage[];
 
   constructor(private _etchService: ProjectEtchService) { }
 

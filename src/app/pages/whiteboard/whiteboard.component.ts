@@ -10,8 +10,8 @@ import { WhiteboardService } from '../services/whiteboard.service';
 export class WhiteboardComponent implements OnInit {
 
   public testShow = true;
-  public fromMyComicImg: IImage;
-  public slideImages: IImage[] = [];
+  public fromMyComicImg!: IImage;
+  public slideImages!: IImage[];
 
   constructor(private _whiteboardService: WhiteboardService) { }
 

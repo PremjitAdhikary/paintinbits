@@ -9,7 +9,7 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class SecondDigitalComicComponent implements OnInit {
 
-  public comics: IImage[];
+  public comics!: IImage[];
 
   constructor(private _secondService: SecondDigitalComicService) { }
 

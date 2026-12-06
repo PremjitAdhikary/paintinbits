@@ -9,9 +9,9 @@ import { LandscapesService } from '../services/landscapes.service';
 })
 export class LandscapesComponent implements OnInit {
 
-  public landscapesFirstImg: IImage;
-  public landscapesGlaciertImg: IImage;
-  public slideImages: IImage[];
+  public landscapesFirstImg!: IImage;
+  public landscapesGlaciertImg!: IImage;
+  public slideImages!: IImage[];
 
   constructor(private _landscapesService: LandscapesService) { }
 

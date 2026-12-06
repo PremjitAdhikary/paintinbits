@@ -9,16 +9,14 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class MakingStoriesComponent implements OnInit {
 
-  public comics: IImage[];
-  public published: IImage;
-  public covers: IImage[];
+  public comics!: IImage[];
+  public published!: IImage;
 
   constructor(private _makingStoriesService: MakingStoriesService) { }
 
   ngOnInit(): void {
     this.comics = this._makingStoriesService.getComic();
     this.published = this._makingStoriesService.getPublished();
-    this.covers = this._makingStoriesService.getCovers();
   }
 
 }

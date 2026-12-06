@@ -9,9 +9,9 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class ImmortalKombatComponent implements OnInit {
 
-  public comics: IImage[];
-  public process: IImage;
-  public perspective: IImage;
+  public comics!: IImage[];
+  public process!: IImage;
+  public perspective!: IImage;
 
   constructor(private _immortalKombatService: ImmortalKombatService) { }
 

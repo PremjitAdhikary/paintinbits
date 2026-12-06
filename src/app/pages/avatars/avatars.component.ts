@@ -9,13 +9,13 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class AvatarsComponent implements OnInit {
 
-  public firstAvatar: IImage;
-  public chicagoAvatar: IImage;
-  public cedarPointAvatar: IImage;
-  public raftingAvatar: IImage;
-  public travellingAvatars: IImage[];
-  public laAvatar: IImage;
-  public lastAvatar: IImage;
+  public firstAvatar!: IImage;
+  public chicagoAvatar!: IImage;
+  public cedarPointAvatar!: IImage;
+  public raftingAvatar!: IImage;
+  public travellingAvatars!: IImage[];
+  public laAvatar!: IImage;
+  public lastAvatar!: IImage;
 
   constructor(private _avatarsService: AvatarsService) { }
 

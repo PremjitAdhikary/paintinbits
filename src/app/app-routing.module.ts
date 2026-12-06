@@ -30,6 +30,7 @@ import { ProjectPanelPrintComponent } from './pages/project-panel-print/project-
 import { AwesomeAssamConventionComponent } from './pages/awesome-assam-convention/awesome-assam-convention.component';
 import { AftermathComponent } from './pages/aftermath/aftermath.component';
 import { SpeedThrillsComponent } from './pages/speed-thrills/speed-thrills.component';
+import { TddStripComponent } from './pages/tdd-strip/tdd-strip.component';
 
 
 const routes: Routes = [
@@ -62,6 +63,7 @@ const routes: Routes = [
   { path: 'articles/awesome-assam-convention', component: AwesomeAssamConventionComponent },
   { path: 'articles/aftermath', component: AftermathComponent },
   { path: 'articles/speed-thrills', component: SpeedThrillsComponent },
+  { path: 'articles/tdd-strip', component: TddStripComponent},
   { path: '', redirectTo: 'article-list', pathMatch: 'full' }, 
   { path: '**', pathMatch: 'full', component: NoSuchPageComponent }
 ];
@@ -80,5 +82,5 @@ export const routingComponents = [
   InnerBrahmaComponent, TheKnotComponent, ElfAndTheRobotComponent, MakingStoriesComponent, 
   NoSuchPageComponent, ArticlePublishedComponent, AgentShotsPatienceComponent, 
   AllWallpapersComponent, ProjectPanelPrintComponent, AwesomeAssamConventionComponent, 
-  AftermathComponent, SpeedThrillsComponent
+  AftermathComponent, SpeedThrillsComponent, TddStripComponent
 ]

@@ -5,7 +5,7 @@ import { Injectable } from '@angular/core';
 })
 export class ImageLocationService {
 
-  private mediaRepoImgLocations = {
+  private mediaRepoImgLocations:Record<string, string> = {
     page_banner: '/header_lo.jpg',
 
     whiteboard_banner: '/whiteboard/ArtWork_02_lo.jpg',
@@ -750,7 +750,7 @@ export class ImageLocationService {
   private mediaRepoHostUrlSuffix: string = '';
   private mediaRepoIIHostUrl: string = 'https://premjitadhikary.github.io/media-repo-ii/paintinbits';
 
-  private externalImgLocations = {
+  private externalImgLocations:Record<string, string> = {
     adm_mesmerize_hi: 'https://premjitadhikary.github.io/Mesmerize/diwali-special/img/myCanvas.jpg',
     adm_mesmerize_lo: 'https://premjitadhikary.github.io/Mesmerize/diwali-special/img/preview.jpg', 
     avf_mesmerize_vs50_preview_hi: 'https://premjitadhikary.github.io/Mesmerize/vs-50/img/animatedPreview-orig.gif',
@@ -759,10 +759,10 @@ export class ImageLocationService {
     avf_mesmerize_sim_combat_preview_lo: 'https://premjitadhikary.github.io/Mesmerize/sim-phone/img/mes-tube/fighters.gif'
   };
 
-  private internalImgLocations = {
+  private internalImgLocations:Record<string, string> = {
   };
 
-  private mediaRepoIIImgLocations = {
+  private mediaRepoIIImgLocations:Record<string, string> = {
     eatr_banner: '/elf-and-the-robot/elf_n_robot_banner_lo.jpg',
     eatr_01_hi: '/elf-and-the-robot/elf_n_robot_p1_hi.jpg',
     eatr_01_lo: '/elf-and-the-robot/elf_n_robot_p1_lo.jpg',
@@ -777,7 +777,9 @@ export class ImageLocationService {
     gogona_cover_hi: '/elf-and-the-robot/Gogona_2025_Cover_v2_hi.jpg',
     gogona_cover_lo: '/elf-and-the-robot/Gogona_2025_Cover_v2_lo.jpg', 
     gogona_backcover_hi: '/elf-and-the-robot/Gogona_2025_BackCover_hi.jpg',
-    gogona_backcover_lo: '/elf-and-the-robot/Gogona_2025_BackCover_lo.jpg',
+    gogona_backcover_lo: '/elf-and-the-robot/Gogona_2025_BackCover_lo.jpg', 
+    gogona_alt_cover_hi: '/elf-and-the-robot/Alt_Cover_art_hi.jpg',
+    gogona_alt_cover_lo: '/elf-and-the-robot/Alt_Cover_art_lo.jpg', 
     
     patience_banner: '/patience/patience_banner_lo.jpg',
     patience_cover_hi: '/patience/patience_cover_hi.jpg',
@@ -935,7 +937,11 @@ export class ImageLocationService {
     st_making_1_hi: '/speed-thrills/st_making_p1_hi.jpg', 
     st_making_1_lo: '/speed-thrills/st_making_p1_lo.jpg',
     st_making_2_hi: '/speed-thrills/st_making_p2_hi.jpg', 
-    st_making_2_lo: '/speed-thrills/st_making_p2_lo.jpg'
+    st_making_2_lo: '/speed-thrills/st_making_p2_lo.jpg', 
+
+    tdds_banner: '/tdd-strip/tdds_banner_lo.jpg',
+    tdds_01_hi: '/tdd-strip/tdds_01_hi.jpg', 
+    tdds_01_lo: '/tdd-strip/tdds_01_lo.jpg'
   };
   
   constructor() { }

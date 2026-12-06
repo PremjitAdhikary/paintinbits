@@ -9,7 +9,7 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class DoodlesComponent implements OnInit {
 
-  public slideImages: IImage[];
+  public slideImages!: IImage[];
 
   constructor(private _doodlesService: DoodlesService) { }
 

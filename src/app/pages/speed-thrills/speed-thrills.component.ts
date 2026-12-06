@@ -8,10 +8,10 @@ import { SpeedThrillsService } from '../services/speed-thrills.service';
   styleUrls: ['./speed-thrills.component.css']
 })
 export class SpeedThrillsComponent implements OnInit {
-  public comicsSingle: IImage[];
-  public comicsDouble: IImage[];
-  public pageMap: number[];
-  public making: IImage[];
+  public comicsSingle!: IImage[];
+  public comicsDouble!: IImage[];
+  public pageMap!: number[];
+  public making!: IImage[];
 
   constructor(private _speedThrillService: SpeedThrillsService) { }
 

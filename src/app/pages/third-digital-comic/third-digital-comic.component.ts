@@ -9,13 +9,13 @@ import { IImage } from 'src/app/shared/domain/image';
 })
 export class ThirdDigitalComicComponent implements OnInit {
 
-  public comics: IImage[];
-  public strip1Inspiration: IImage;
-  public strip1Slide: IImage[];
-  public strangeSlide: IImage[];
-  public strip3Inspiration: IImage;
-  public strip4Blacks: IImage;
-  public thirdWin: IImage;
+  public comics!: IImage[];
+  public strip1Inspiration!: IImage;
+  public strip1Slide!: IImage[];
+  public strangeSlide!: IImage[];
+  public strip3Inspiration!: IImage;
+  public strip4Blacks!: IImage;
+  public thirdWin!: IImage;
 
   constructor(private _thirdService: ThirdDigitalComicService) { }
 
